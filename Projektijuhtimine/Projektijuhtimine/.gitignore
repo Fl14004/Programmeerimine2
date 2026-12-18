@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.suo
+Projektijuhtimine.WebAPI/App_Data/Files/
+appsettings.Local.json
